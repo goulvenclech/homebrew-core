@@ -30,6 +30,8 @@ class Txr < Formula
     depends_on "zlib-ng-compat"
   end
 
+  deny_network_access!
+
   def install
     # FIXME: We need to bypass the compiler shim to work around `-mbranch-protection=standard`
     # (specifically pac-ret) causing tests/012/compile.tl to fail with an illegal instruction
