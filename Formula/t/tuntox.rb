@@ -27,6 +27,8 @@ class Tuntox < Formula
   depends_on "pkgconf" => :build
   depends_on "toxcore"
 
+  deny_network_access!
+
   def install
     inreplace "gitversion.h", /.*/, '#define GITVERSION "N/A"'
     inreplace "Makefile" do |s|
