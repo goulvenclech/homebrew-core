@@ -29,6 +29,8 @@ class Tdb < Formula
 
   conflicts_with "jena", because: "both install `tdbbackup`, `tdbdump` binaries"
 
+  deny_network_access!
+
   def install
     system "./configure", "--bundled-libraries=NONE",
                           "--disable-python",
