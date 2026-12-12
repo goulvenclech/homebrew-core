@@ -22,6 +22,8 @@ class StanfordNer < Formula
 
   depends_on "openjdk"
 
+  deny_network_access!
+
   def install
     libexec.install Dir["*"]
     bin.install Dir["#{libexec}/*.sh"]
