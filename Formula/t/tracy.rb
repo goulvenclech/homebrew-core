@@ -61,6 +61,8 @@ class Tracy < Formula
         revision: "1e8a19253138510f35ee2c68dc641e5b5c83c7b5"
   end
 
+  deny_network_access!
+
   def install
     staging_prefix = buildpath/"brew"
     ENV.prepend_path "CMAKE_PREFIX_PATH", staging_prefix
